@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#174b3d">
+<meta name="theme-color" content="#174b3d">\n<link rel="manifest" href="./manifest.webmanifest">\n<link rel="icon" href="./icon.svg" type="image/svg+xml">
 <title>Modul 4 — Berkarya Kreatif dalam Pengolahan Pangan</title>
 <style>
 :root{--g:#174b3d;--g2:#246b50;--lime:#d8f36a;--paper:#f4f6ef;--ink:#20352e;--muted:#66766d;--line:#e2e9df}
@@ -49,7 +49,7 @@ button:disabled{opacity:.35;cursor:not-allowed}.secondary{background:#fff;color:
 <button style="margin-top:14px" onclick="calculate()">Hitung harga saran</button>
 <div class="result" id="calcResult" aria-live="polite">Hasil perhitungan akan muncul di sini.</div>
 </section>
-<div class="footer">Sumber: Modul 4 Prakarya dan Kewirausahaan Paket C, Kemendikbud (2018). Materi disusun mengikuti urutan 10 slide PPT yang diberikan.</div>
+<section class="panel" id="installPanel" style="display:none"><div class="eyebrow">APLIKASI DI HP ANDA</div><h2 class="slide-title">Pasang aplikasi Modul 4</h2><p>Tambahkan ke layar utama agar bisa dibuka seperti aplikasi. Setelah halaman pernah dibuka, materi juga dapat diakses tanpa koneksi internet.</p><button id="installBtn" onclick="installApp()">Pasang aplikasi</button><div id="installHelp" class="feedback"></div></section>\n<div class="footer">Sumber: Modul 4 Prakarya dan Kewirausahaan Paket C, Kemendikbud (2018). Materi disusun mengikuti urutan 10 slide PPT yang diberikan.</div>
 </main>
 <script>
 const slides=[
