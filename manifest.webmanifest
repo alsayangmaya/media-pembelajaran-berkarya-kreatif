@@ -1,0 +1,14 @@
+{
+  "name": "Modul 4 — Berkarya Kreatif dalam Pengolahan Pangan",
+  "short_name": "Modul 4",
+  "description": "Aplikasi pembelajaran Prakarya dan Kewirausahaan Paket C.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6ef",
+  "theme_color": "#174b3d",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
