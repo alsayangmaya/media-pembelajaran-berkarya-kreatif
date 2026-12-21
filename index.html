@@ -2,60 +2,77 @@
 <html lang="id">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#153d32"><title>Berkarya Kreatif dalam Pengolahan Pangan</title>
+<meta name="theme-color" content="#174b3d">
+<title>Modul 4 — Berkarya Kreatif dalam Pengolahan Pangan</title>
 <style>
-:root{--green:#174b3d;--lime:#d8f36a;--cream:#fffaf0;--ink:#20352e;--muted:#64756d}
-*{box-sizing:border-box}body{margin:0;background:#f3f5ef;color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
-header{background:var(--green);color:white;padding:22px max(20px,calc((100% - 980px)/2));}
-.brand{font-size:12px;letter-spacing:2px;color:#d8f36a;font-weight:800}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.pill{border:1px solid #ffffff55;border-radius:99px;padding:5px 12px;font-size:12px}
-main{max-width:980px;margin:auto;padding:28px 18px 70px}
-.hero{background:linear-gradient(135deg,#174b3d,#276a50);color:white;border-radius:24px;padding:clamp(26px,6vw,58px);position:relative;overflow:hidden}
-.hero:after{content:"🍓";position:absolute;right:5%;bottom:-22px;font-size:clamp(90px,18vw,180px);opacity:.2}
-h1{font-size:clamp(32px,6vw,58px);line-height:1.08;margin:14px 0}.hero p{max-width:560px;color:#e5f1e9}
-button{border:0;border-radius:13px;padding:12px 18px;font-weight:800;cursor:pointer;background:var(--lime);color:#183d31}
-.secondary{background:white;color:var(--green);border:1px solid #dce5dc}
-.progress{height:7px;background:#dfe7df;border-radius:10px;margin:24px 0 8px;overflow:hidden}.bar{height:100%;width:10%;background:#79a93c;transition:.25s}
+:root{--g:#174b3d;--g2:#246b50;--lime:#d8f36a;--paper:#f4f6ef;--ink:#20352e;--muted:#66766d;--line:#e2e9df}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+header{background:var(--g);color:#fff;padding:18px max(20px,calc((100% - 980px)/2));display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-size:12px;letter-spacing:2px;color:var(--lime);font-weight:900}.course{font-size:14px;font-weight:800}.tag{border:1px solid #ffffff66;border-radius:30px;padding:7px 12px;font-size:12px}
+main{max-width:980px;margin:auto;padding:26px 18px 60px}.hero{background:linear-gradient(135deg,#174b3d,#287456);color:white;border-radius:25px;padding:clamp(25px,6vw,58px);position:relative;overflow:hidden}
+.hero:after{content:"🍓";position:absolute;right:5%;bottom:-22px;font-size:clamp(100px,20vw,190px);opacity:.2}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.08;margin:14px 0}.hero p{max-width:570px;color:#e5f1e9;font-size:17px}
+button{border:0;border-radius:13px;padding:12px 18px;font-weight:850;cursor:pointer;background:var(--lime);color:#173d30;font-size:14px}
+button:disabled{opacity:.35;cursor:not-allowed}.secondary{background:#fff;color:var(--g);border:1px solid var(--line)}
+.progress{height:8px;background:#dfe7df;border-radius:20px;margin:24px 0 7px;overflow:hidden}.bar{height:100%;width:10%;background:#79a93c;transition:.25s}
 .meta{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
-.panel{background:white;border:1px solid #e4e9e1;border-radius:22px;padding:clamp(20px,4vw,36px);margin-top:16px;box-shadow:0 10px 30px #183d310a}
-.eyebrow{font-size:12px;letter-spacing:1.5px;color:#6b8c43;font-weight:900}.slide-title{font-size:clamp(25px,4vw,38px);line-height:1.2;margin:8px 0 10px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:23px;padding:clamp(20px,4vw,36px);margin-top:16px;box-shadow:0 10px 30px #183d3108}
+.eyebrow{font-size:12px;letter-spacing:1.5px;color:#718d4a;font-weight:900}.slide-title{font-size:clamp(26px,4vw,39px);line-height:1.18;margin:8px 0 10px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:22px}
-.card{background:#f5f8f1;border-radius:16px;padding:17px}.card b{display:block;color:var(--green);margin-bottom:5px}
-.controls{display:flex;justify-content:space-between;gap:10px;margin-top:18px}.controls button{min-width:110px}
-ul{padding-left:20px}.footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}
+.card{background:#f5f8f1;border-radius:16px;padding:17px;border:1px solid #edf1e9}.card b{display:block;color:var(--g);margin-bottom:5px}
+.note{background:#f0f7df;border-left:4px solid #9bbd4e;border-radius:10px;padding:13px 15px;margin-top:18px}
+.controls{display:flex;justify-content:space-between;gap:10px;margin-top:18px}.controls button{min-width:120px}
+.section-label{margin:30px 0 8px;font-size:13px;color:var(--g);font-weight:900;letter-spacing:1px}
 .quiz label{display:block;background:#f5f8f1;padding:12px;border-radius:12px;margin:8px 0;cursor:pointer}.quiz input{margin-right:8px}
-#feedback{font-weight:700;margin-top:10px}
-@media(max-width:500px){.top{align-items:flex-start}.controls button{min-width:0;flex:1}}
+.feedback{font-weight:750;margin:12px 0}.quiz .question{margin:18px 0}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-top:15px}
+.calc label{font-size:13px;font-weight:750;color:var(--muted)}.calc input{width:100%;padding:11px;border:1px solid #dce5da;border-radius:10px;font:inherit;margin-top:5px}
+.result{background:#f0f7df;border-radius:14px;padding:16px;margin-top:14px}.result strong{color:var(--g);font-size:20px}
+.footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}
+@media(max-width:520px){header{align-items:flex-start}.course{font-size:12px}.tag{max-width:112px}.controls button{min-width:0;flex:1}}
 </style></head>
 <body>
-<header><div class="top"><div><div class="brand">BELAJAR • BERKARYA • BERWIRAUSAHA</div><strong>MODUL 04 / PRAKARYA & KEWIRAUSAHAAN</strong></div><span class="pill">Paket C • Setara SMA/MA</span></div></header>
+<header><div><div class="brand">BELAJAR • BERKARYA • BERWIRAUSAHA</div><div class="course">MODUL 04 / PRAKARYA & KEWIRAUSAHAAN</div></div><span class="tag">Paket C • Setara SMA/MA</span></header>
 <main>
-<section class="hero"><div class="brand">LEZAT & AMAN UNTUK DIKONSUMSI</div><h1>Berkarya Kreatif<br>dalam Pengolahan Pangan</h1><p>Kenali proses pengolahan, buat kemasan menarik, dan hitung harga produk dengan tepat.</p><button onclick="go(1)">MULAI BELAJAR →</button></section>
-<div class="progress"><div class="bar" id="bar"></div></div><div class="meta"><span id="counter">Materi 1 dari 10</span><span id="pct">10%</span></div>
+<section class="hero"><div class="brand">LEZAT & AMAN UNTUK DIKONSUMSI</div><h1>Berkarya Kreatif<br>dalam Pengolahan Pangan</h1><p>Kenali proses pengolahan, buat kemasan menarik, dan hitung harga produk dengan tepat.</p><button onclick="go(0)">MULAI BELAJAR →</button></section>
+<div class="progress"><div class="bar" id="bar"></div></div><div class="meta"><span id="counter">Slide 1 dari 10</span><span id="pct">10%</span></div>
 <section class="panel" id="content" aria-live="polite"></section>
-<div class="controls"><button class="secondary" onclick="go(current-1)" id="prev">← Sebelumnya</button><button onclick="go(current+1)" id="next">Berikutnya →</button></div>
-<div class="footer">Materi dirangkum dari Modul 4 Prakarya dan Kewirausahaan • Kemendikbud (2018)</div>
+<div class="controls"><button class="secondary" id="prev" onclick="go(current-1)">← Sebelumnya</button><button id="next" onclick="go(current+1)">Berikutnya →</button></div>
+<section class="panel">
+<div class="eyebrow">ALAT BANTU BELAJAR</div><h2 class="slide-title">Kalkulator biaya produksi</h2>
+<p>Masukkan total biaya dan jumlah produk untuk mengetahui biaya produksi per kemasan. Angka ini membantu menentukan harga jual.</p>
+<div class="calc">
+<label>Total biaya produksi (Rp)<input id="cost" type="number" min="0" placeholder="Contoh: 150000"></label>
+<label>Jumlah produk (kemasan)<input id="qty" type="number" min="1" placeholder="Contoh: 30"></label>
+<label>Keuntungan per produk (%)<input id="margin" type="number" min="0" value="30"></label>
+</div>
+<button style="margin-top:14px" onclick="calculate()">Hitung harga saran</button>
+<div class="result" id="calcResult" aria-live="polite">Hasil perhitungan akan muncul di sini.</div>
+</section>
+<div class="footer">Sumber: Modul 4 Prakarya dan Kewirausahaan Paket C, Kemendikbud (2018). Materi disusun mengikuti urutan 10 slide PPT yang diberikan.</div>
 </main>
 <script>
-const lessons = [
-{title:"Selamat datang!",desc:"Berkarya Kreatif dalam Pengolahan Pangan",items:[["Paket C","Setara SMA/MA"],["Fokus belajar","Produksi, kemasan, dan nilai jual"],["Tujuan","Mampu merancang, membuat, mengemas, menguji, dan memasarkan produk pangan."]]},
-{title:"Apa yang akan kita pelajari?",desc:"Tiga bagian utama yang saling terhubung: produksi, kemasan, dan nilai jual.",items:[["01 • AYO BERKARYA","Mengolah bahan pangan nabati atau hewani dengan teknik pengawetan."],["02 • SAJIKAN & KEMAS","Memilih kemasan yang aman, bersih, kuat, dan menarik."],["03 • ADA RASA, ADA HARGA","Merinci biaya produksi dan menentukan harga jual serta perkiraan laba-rugi."]]},
-{title:"Dari bahan mentah menjadi produk",desc:"Pengolahan pangan adalah rangkaian kegiatan mengubah bahan mentah menjadi makanan siap konsumsi atau produk setengah jadi.",items:[["BAHAN PANGAN","Nabati: buah, sayur, umbi. Hewani: daging, ikan, telur, susu."],["TEKNIK PENGAWETAN","Pengawetan dapat dilakukan secara fisik, biologis, maupun kimiawi."],["HASIL PENGOLAHAN","Rasa baik, nilai estetis, kualitas terjaga, dan aman dikonsumsi."],["KUNCI UTAMA","Kenali karakteristik bahan sebelum memilih cara pengolahan."]]},
+const slides=[
+{title:"Berkarya Kreatif dalam Pengolahan Pangan",desc:"LEZAT & AMAN UNTUK DIKONSUMSI • PRAKARYA DAN KEWIRAUSAHAAN • Paket C — Setara SMA/MA",items:[["FOKUS","Kenali proses pengolahan pangan."],["KREATIVITAS","Buat kemasan yang menarik."],["KEWIRAUSAHAAN","Hitung harga produk dengan tepat."]],note:"Selamat belajar. Mari berkarya dengan pangan yang lezat, aman, dan bernilai."},
+{title:"Apa yang akan kita pelajari?",desc:"Tiga bagian utama yang saling terhubung: produksi, kemasan, dan nilai jual.",items:[["01 • AYO BERKARYA","Mengolah bahan pangan nabati atau hewani dengan teknik pengawetan."],["02 • SAJIKAN & KEMAS","Memilih kemasan yang aman, bersih, kuat, dan menarik."],["03 • ADA RASA, ADA HARGA","Merinci biaya produksi dan menentukan harga jual serta perkiraan laba-rugi."]],note:"Tujuan: mampu merancang, membuat, mengemas, menguji, dan memasarkan produk pangan."},
+{title:"Dari bahan mentah menjadi produk",desc:"Pengolahan pangan adalah rangkaian kegiatan mengubah bahan mentah menjadi makanan siap konsumsi atau produk setengah jadi.",items:[["BAHAN PANGAN","Bahan nabati: buah, sayur, umbi. Bahan hewani: daging, ikan, telur, susu."],["TEKNIK PENGAWETAN","Pengawetan dapat dilakukan secara fisik, biologis, maupun kimiawi."],["HASIL PENGOLAHAN","Produk diharapkan memiliki rasa baik, nilai estetis, kualitas terjaga, dan aman dikonsumsi."],["KUNCI UTAMA","Kenali karakteristik bahan sebelum memilih cara pengolahan."]]},
 {title:"4 tahap berkarya kreatif",desc:"Rencanakan dengan baik, kerjakan secara aman, lalu uji hasilnya.",items:[["1 • PERENCANAAN","Identifikasi kebutuhan, amati potensi bahan lokal, lalu tentukan ide produk."],["2 • PEMBUATAN","Siapkan bahan dan alat. Olah sesuai teknik serta perhatikan keselamatan kerja."],["3 • PENGEMASAN","Pilih wadah yang sesuai, bersih, aman, dan memiliki tampilan menarik."],["4 • EVALUASI","Uji rasa dan kualitas. Catat masukan sebagai bahan perbaikan."]]},
-{title:"Contoh karya: selai stroberi–apel",desc:"Contoh pengawetan dengan pemanisan dari Modul 4.",items:[["BAHAN UTAMA","500 g stroberi • 1 apel Malang • jeruk nipis • 80 g gula"],["LANGKAH 1 — SIAPKAN","Potong stroberi. Kupas dan parut apel, lalu beri perasan jeruk nipis agar tidak cepat kecokelatan."],["LANGKAH 2 — MASAK","Campur buah dan gula. Masak sambil diaduk dan ditekan hingga mendidih serta mengental."],["LANGKAH 3 — KEMAS","Dinginkan, masukkan ke botol kaca yang telah disterilkan, lalu tutup rapat."],["TIPS","Gunakan api sedang dan aduk terus agar selai tidak hangus."]]},
+{title:"Contoh karya: selai stroberi–apel",desc:"Contoh pengawetan dengan pemanisan dari Modul 4.",items:[["BAHAN UTAMA","500 g stroberi • 1 apel Malang • jeruk nipis • 80 g gula."],["LANGKAH 1 — SIAPKAN","Potong stroberi. Kupas dan parut apel, lalu beri perasan jeruk nipis agar tidak cepat kecokelatan."],["LANGKAH 2 — MASAK","Campur buah dan gula. Masak sambil diaduk dan ditekan hingga mendidih serta mengental."],["LANGKAH 3 — KEMAS","Dinginkan, masukkan ke botol kaca yang telah disterilkan, lalu tutup rapat."]],note:"Tips: gunakan api sedang dan aduk terus agar selai tidak hangus."},
 {title:"Aman dimulai dari kebersihan",desc:"Keselamatan kerja dan kebersihan perlu dijaga selama proses pengolahan.",items:[["BERSIHKAN DIRI","Cuci tangan sebelum bekerja. Gunakan sarung tangan bila tersedia."],["GUNAKAN PERLENGKAPAN","Pakai celemek dan ikat rambut agar tidak jatuh ke makanan."],["HATI-HATI DENGAN ALAT","Gunakan pisau, alat listrik, dan wadah pecah belah dengan hati-hati."],["JAGA AREA KERJA","Pastikan tempat kerja bersih, rapi, dan kerja sama terjaga."]],note:"Pangan yang baik harus diolah dengan cara yang bersih dan bertanggung jawab."},
-{title:"Sajikan dan kemas yang cantik",desc:"Kemasan bukan hanya memperindah produk, tetapi juga melindungi kualitas pangan.",items:[["FUNGSI KEMASAN","Mewadahi, melindungi produk dari kerusakan dan kontaminasi, serta membantu promosi."],["PILIH BAHAN YANG TEPAT","Contoh bahan: kertas, kaca/gelas, plastik, dan bahan yang dapat terurai secara biologis."],["KRITERIA KEMASAN","Tidak berbau, kuat, mudah didapat, bersih, aman bagi kesehatan, dan mudah digunakan."],["SEBELUM PRODUK DIJUAL","Pastikan wadah bersih dan sesuai pangan; lindungi dari udara luar; cantumkan informasi produk/nutrisi; buat tampilan rapi dan menarik."]]},
-{title:"Ada rasa, ada harga",desc:"Harga jual perlu mempertimbangkan biaya yang dikeluarkan agar usaha dapat berjalan dan memberi keuntungan.",items:[["CATAT SEMUA BIAYA","Bahan baku • bahan tambahan • kemasan • biaya pendukung produksi"],["HITUNG BIAYA PER PRODUK","Total biaya produksi ÷ jumlah produk yang dihasilkan = biaya produksi per kemasan."],["TENTUKAN HARGA JUAL","Harga jual harus menutup biaya produksi dan mempertimbangkan keuntungan serta harga pasar."],["EVALUASI LABA / RUGI","Bandingkan pendapatan penjualan dengan total biaya."]]},
-{title:"Saatnya praktik!",desc:"Tantangan mini: rancang satu produk olahan pangan khas daerahmu.",items:[["01 • TEMUKAN IDE","Pilih bahan nabati atau hewani yang mudah ditemukan di daerahmu."],["02 • BUAT PRODUK","Tuliskan bahan, alat, teknik pengawetan, dan langkah pembuatannya."],["03 • RANCANG KEMASAN","Pilih wadah yang aman, bersih, kuat, dan menarik."],["04 • HITUNG BIAYA","Catat pengeluaran, jumlah produk, harga jual, dan perkiraan laba-rugi."],["05 • UJI & PERBAIKI","Minta pendapat teman/keluarga/tutor, lalu catat saran perbaikan."]]},
-{title:"Selesai belajar — cek pemahamanmu",desc:"Karya pangan bernilai dimulai dari proses yang baik.",items:[["01","Olah bahan dengan tahapan yang benar dan aman."],["02","Gunakan kemasan yang melindungi dan menarik."],["03","Hitung biaya sebelum menentukan harga jual."]],quiz:true}
+{title:"Sajikan dan kemas yang cantik",desc:"Kemasan bukan hanya memperindah produk, tetapi juga melindungi kualitas pangan.",items:[["FUNGSI KEMASAN","Mewadahi, melindungi produk dari kerusakan dan kontaminasi, serta membantu promosi."],["PILIH BAHAN YANG TEPAT","Contoh bahan: kertas, kaca/gelas, plastik, dan bahan yang dapat terurai secara biologis."],["KRITERIA KEMASAN","Tidak berbau, kuat, mudah didapat, bersih, aman bagi kesehatan, dan mudah digunakan."],["SEBELUM PRODUK DIJUAL","Pastikan wadah bersih dan sesuai pangan; lindungi produk dari udara luar; cantumkan informasi produk/nutrisi dengan jelas; buat tampilan rapi dan menarik."]]},
+{title:"Ada rasa, ada harga",desc:"Harga jual perlu mempertimbangkan biaya yang dikeluarkan agar usaha dapat berjalan dan memberi keuntungan.",items:[["CATAT SEMUA BIAYA","Bahan baku • bahan tambahan • kemasan • biaya pendukung produksi."],["HITUNG BIAYA PER PRODUK","Total biaya produksi ÷ jumlah produk yang dihasilkan = biaya produksi per kemasan."],["TENTUKAN HARGA JUAL","Harga jual harus menutup biaya produksi dan mempertimbangkan keuntungan serta harga pasar."],["EVALUASI LABA / RUGI","Bandingkan pendapatan penjualan dengan total biaya."]]},
+{title:"Saatnya praktik!",desc:"Tantangan mini: rancang satu produk olahan pangan khas daerahmu.",items:[["01 • TEMUKAN IDE","Pilih bahan nabati atau hewani yang mudah ditemukan di daerahmu."],["02 • BUAT PRODUK","Tuliskan bahan, alat, teknik pengawetan, dan langkah pembuatannya."],["03 • RANCANG KEMASAN","Pilih wadah yang aman, bersih, kuat, dan menarik."],["04 • HITUNG BIAYA","Catat pengeluaran, jumlah produk, harga jual, dan perkiraan laba-rugi."],["05 • UJI & PERBAIKI","Minta pendapat teman, keluarga, atau tutor, lalu catat saran perbaikan."]]},
+{title:"Selesai belajar — cek pemahamanmu",desc:"Karya pangan bernilai dimulai dari proses yang baik.",items:[["INGAT 3 HAL INI","Olah bahan dengan tahapan yang benar dan aman. Gunakan kemasan yang melindungi dan menarik. Hitung biaya sebelum menentukan harga jual."]],quiz:true}
 ];
 let current=0;
-function go(n){current=Math.max(0,Math.min(lessons.length-1,n));render();document.getElementById('content').scrollIntoView({behavior:'smooth',block:'start'});}
-function render(){const l=lessons[current];document.getElementById('counter').textContent='Materi '+(current+1)+' dari '+lessons.length;document.getElementById('pct').textContent=Math.round((current+1)/lessons.length*100)+'%';document.getElementById('bar').style.width=((current+1)/lessons.length*100)+'%';document.getElementById('prev').disabled=current===0;document.getElementById('next').textContent=current===lessons.length-1?'Ulangi ↻':'Berikutnya →';document.getElementById('next').onclick=()=>go(current===lessons.length-1?0:current+1);
-let h='<div class="eyebrow">MODUL 04 / PRAKARYA & KEWIRAUSAHAAN</div><h2 class="slide-title">'+l.title+'</h2><p>'+l.desc+'</p><div class="cards">'+l.items.map(x=>'<div class="card"><b>'+x[0]+'</b>'+x[1]+'</div>').join('')+'</div>';
-if(l.note)h+='<p><strong>Ingat:</strong> '+l.note+'</p>';
-if(l.quiz)h+='<div class="quiz"><h3>Cek pemahamanmu</h3><p>1. Sebutkan empat tahap pembuatan produk pangan.</p><label><input type="radio" name="q" value="a">Memilih, membeli, menjual, mengiklankan</label><label><input type="radio" name="q" value="b">Perencanaan, pembuatan, pengemasan, evaluasi</label><label><input type="radio" name="q" value="c">Memasak, makan, mencuci, menyimpan</label><button onclick="check()">Periksa jawaban</button><div id="feedback"></div><p>2. Mengapa kemasan harus aman dan bersih?</p><p>3. Apa yang perlu dihitung sebelum menentukan harga jual?</p></div><p><strong>Terus kreatif, jaga kualitas, dan berani berkarya!</strong></p>';
+function go(n){current=Math.max(0,Math.min(9,n));render();document.getElementById('content').scrollIntoView({behavior:'smooth',block:'start'});}
+function render(){const s=slides[current];document.getElementById('counter').textContent='Slide '+(current+1)+' dari 10';document.getElementById('pct').textContent=((current+1)*10)+'%';document.getElementById('bar').style.width=((current+1)*10)+'%';document.getElementById('prev').disabled=current===0;document.getElementById('next').textContent=current===9?'Kembali ke awal ↻':'Berikutnya →';document.getElementById('next').onclick=()=>go(current===9?0:current+1);
+let h='<div class="eyebrow">MODUL 04 / PRAKARYA & KEWIRAUSAHAAN • '+String(current+1).padStart(2,'0')+'</div><h2 class="slide-title">'+s.title+'</h2><p>'+s.desc+'</p><div class="cards">'+s.items.map(x=>'<div class="card"><b>'+x[0]+'</b>'+x[1]+'</div>').join('')+'</div>';
+if(s.note)h+='<div class="note">'+s.note+'</div>';
+if(s.quiz)h+='<div class="quiz"><div class="section-label">CEK PEMAHAMANMU</div><div class="question"><b>1. Sebutkan empat tahap pembuatan produk pangan.</b><label><input type="radio" name="q1" value="a">Memilih, membeli, menjual, mengiklankan</label><label><input type="radio" name="q1" value="b">Perencanaan, pembuatan, pengemasan, evaluasi</label><label><input type="radio" name="q1" value="c">Memasak, makan, mencuci, menyimpan</label></div><div class="question"><b>2. Mengapa kemasan harus aman dan bersih?</b><label><input type="radio" name="q2" value="a">Untuk melindungi pangan dari kerusakan dan kontaminasi</label><label><input type="radio" name="q2" value="b">Agar biaya selalu lebih mahal</label><label><input type="radio" name="q2" value="c">Supaya isi produk tidak terlihat</label></div><div class="question"><b>3. Apa yang perlu dihitung sebelum menentukan harga jual?</b><label><input type="radio" name="q3" value="a">Warna kesukaan pembeli saja</label><label><input type="radio" name="q3" value="b">Jumlah pengikut media sosial</label><label><input type="radio" name="q3" value="c">Total biaya produksi dan jumlah produk</label></div><button onclick="checkQuiz()">Periksa jawaban</button><div id="feedback" class="feedback" aria-live="polite"></div></div><div class="note">Terus kreatif, jaga kualitas, dan berani berkarya!<br><small>Sumber: Modul 4 Prakarya dan Kewirausahaan Paket C, Kemendikbud (2018).</small></div>';
 document.getElementById('content').innerHTML=h;}
-function check(){let v=document.querySelector('input[name="q"]:checked');document.getElementById('feedback').textContent=!v?'Pilih salah satu jawaban dahulu.':v.value==='b'?'Benar! Empat tahapnya adalah perencanaan, pembuatan, pengemasan, dan evaluasi.':'Belum tepat. Coba pelajari kembali materi 4.';}
+function checkQuiz(){const ans={q1:'b',q2:'a',q3:'c'};let score=0,answered=0;for(const [q,a] of Object.entries(ans)){const v=document.querySelector('input[name="'+q+'"]:checked');if(v){answered++;if(v.value===a)score++;}}const f=document.getElementById('feedback');f.textContent=answered<3?'Jawab semua 3 pertanyaan terlebih dahulu.':'Nilai kamu: '+score+'/3. '+(score===3?'Hebat! Semua jawaban benar.':'Baca kembali materi dan coba lagi.');}
+function calculate(){const c=Number(document.getElementById('cost').value),q=Number(document.getElementById('qty').value),m=Number(document.getElementById('margin').value);const r=document.getElementById('calcResult');if(c<=0||q<=0||m<0){r.textContent='Masukkan total biaya dan jumlah produk yang valid.';return;}const unit=c/q,price=unit*(1+m/100);r.innerHTML='Biaya per kemasan: <strong>'+rupiah(unit)+'</strong><br>Harga jual saran (markup '+m+'%): <strong>'+rupiah(price)+'</strong><br><small>Harga ini perkiraan. Sesuaikan dengan kondisi pasar dan biaya lain.</small>';}
+function rupiah(n){return new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(n);}
 render();
 </script></body></html>
